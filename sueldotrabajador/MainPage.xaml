@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="sueldotrabajador.MainPage"
+             Title="Sueldo Semanal">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Cálculo de Sueldo Semanal"
+               FontSize="24"
+               HorizontalOptions="Center"
+               FontAttributes="Bold" />
+
+        <Entry x:Name="txtHoras"
+               Placeholder="Ingrese las horas trabajadas"
+               Keyboard="Numeric" />
+
+        <Entry x:Name="txtPagoHora"
+               Placeholder="Ingrese el pago por hora"
+               Keyboard="Numeric" />
+
+        <Button Text="Calcular Sueldo"
+                BackgroundColor="#007ACC"
+                TextColor="White"
+                Clicked="Calcular_Clicked" />
+
+        <Label x:Name="lblResultado"
+               FontSize="18"
+               TextColor="Green"
+               HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
